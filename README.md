@@ -1,0 +1,1 @@
+ALTZ] - Multitool 🔧 About 'ALTZ' Multi-tool Quick, Easy Installation Fully Automatic Updates Developed 100% in Python Fully Open Source & Free Forever Made for Windows & Linux (although MacOS is supported) NO REQUIREMENTS - Installs Python & Dependencies Automatically (Windows & Linux Only) ✨ Installation Guide Windows Simply run 'setup.bat'.
